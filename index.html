@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Узнать пожелание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Узнать пожелание</h1>
+        
+        <div class="hint">
+            Введите имя человека, которому вы дарите подарок, чтобы узнать его пожелание
+        </div>
+        
+        <div class="input-group">
+            <label for="friendName">Имя вашего друга</label>
+            <input type="text" id="friendName" placeholder="Например: Иван" autocomplete="off">
+        </div>
+        
+        <button id="checkBtn">Узнать пожелание</button>
+        
+        <div id="loading" class="loading">Проверяем</div>
+        
+        <div id="result" class="result-card">
+            <div id="resultContent"></div>
+        </div>
+        
+        <div id="error" class="error-message"></div>
+        
+        <div class="back-link">
+            <a href="">← Вернуться на главную</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
